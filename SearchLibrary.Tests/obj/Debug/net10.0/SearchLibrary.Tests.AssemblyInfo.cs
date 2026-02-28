@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SearchLibrary.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+570883cccd92a76fcef2c073dd84ee2a1d17b543")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+70354c9f17eecdcc9e3e198dc5c60aa7f9c50050")]
 [assembly: System.Reflection.AssemblyProductAttribute("SearchLibrary.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SearchLibrary.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
