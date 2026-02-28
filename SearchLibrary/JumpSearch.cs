@@ -2,9 +2,9 @@ using System;
 
 namespace SearchLibrary
 {
-    public class JumpSearch
+    public class JumpSearch : ISearchAlgorithm
     {
-        public static int Search(int[] arr, int target)
+        public int Search(int[] arr, int target)
         {
             // Handle empty or null array
             if (arr == null || arr.Length == 0)

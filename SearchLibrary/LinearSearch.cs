@@ -1,8 +1,8 @@
 namespace SearchLibrary
 {
-    public class LinearSearch
+    public class LinearSearch : ISearchAlgorithm
     {
-        public static int Search(int[] arr, int target)
+        public int Search(int[] arr, int target)
         {
             for (int i = 0; i < arr.Length; i++)
             {

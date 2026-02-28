@@ -1,8 +1,8 @@
 namespace SearchLibrary
 {
-    public class BinarySearch
+    public class BinarySearch : ISearchAlgorithm
     {
-        public static int Search(int[] arr, int target)
+        public int Search(int[] arr, int target)
         {
             int left = 0;
             int right = arr.Length - 1;
