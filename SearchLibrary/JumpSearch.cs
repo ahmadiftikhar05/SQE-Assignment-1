@@ -24,7 +24,6 @@ namespace SearchLibrary
                     return -1;
             }
 
-            // Linear search within the block
             while (prev < Math.Min(step, n) && arr[prev] < target)
             {
                 prev++;
