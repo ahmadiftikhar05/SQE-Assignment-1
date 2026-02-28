@@ -1,0 +1,12 @@
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\bin\Debug\net10.0\SearchLibrary.deps.json
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\bin\Debug\net10.0\SearchLibrary.dll
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\bin\Debug\net10.0\SearchLibrary.pdb
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\obj\Debug\net10.0\SearchLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\obj\Debug\net10.0\SearchLibrary.AssemblyInfoInputs.cache
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\obj\Debug\net10.0\SearchLibrary.AssemblyInfo.cs
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\obj\Debug\net10.0\SearchLibrary.csproj.CoreCompileInputs.cache
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\obj\Debug\net10.0\SearchLibrary.sourcelink.json
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\obj\Debug\net10.0\SearchLibrary.dll
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\obj\Debug\net10.0\refint\SearchLibrary.dll
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\obj\Debug\net10.0\SearchLibrary.pdb
+C:\Users\omerj\OneDrive - Higher Education Commission\Desktop\University\6 Sem\SQE\SQE-Assignment-1\SearchLibrary\obj\Debug\net10.0\ref\SearchLibrary.dll
