@@ -6,11 +6,16 @@ namespace SearchLibrary
     {
         public static int Search(int[] arr, int target)
         {
+            // Handle empty or null array
+            if (arr == null || arr.Length == 0)
+                return -1;
+
             int n = arr.Length;
-            int step = (int)Math.Sqrt(n);
+            int step = (int)Math.Sqrt(n); // Jump size
             int prev = 0;
 
-            while (arr[Math.Min(step, n) - 1] < target)
+            // Jump through blocks
+            while (prev < n && arr[Math.Min(step, n) - 1] < target)
             {
                 prev = step;
                 step += (int)Math.Sqrt(n);
@@ -19,18 +24,17 @@ namespace SearchLibrary
                     return -1;
             }
 
-            while (arr[prev] < target)
+            // Linear search within the block
+            while (prev < Math.Min(step, n) && arr[prev] < target)
             {
                 prev++;
-
-                if (prev == Math.Min(step, n))
-                    return -1;
             }
 
-            if (arr[prev] == target)
+            // Check if element found
+            if (prev < n && arr[prev] == target)
                 return prev;
 
-            return -1;
+            return -1; // Element not found
         }
     }
 }
