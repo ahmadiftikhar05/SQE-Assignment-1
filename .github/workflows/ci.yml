@@ -25,6 +25,5 @@ jobs:
     - name: Build solution
       run: dotnet build --no-restore
 
-    - name: Run tests
-      run: dotnet test --no-build --verbosity normal
-      if: false
+    - name: Run tests (Failing Tests Only)
+      run: dotnet test --no-build --verbosity normal --filter "TestCategory=FailingTests"
