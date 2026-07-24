@@ -58,6 +58,26 @@ namespace SearchLibrary.Tests
             int[] arr = { 7 };
             Assert.That(_search.Search(arr, 3), Is.EqualTo(-1));
         }
+
+        // ==============================
+        // ❌ FAILING TEST CASES
+        // ==============================
+
+        [Test, Category("FailingTests")]
+        public void LinearSearch_Fail_WrongExpectedIndex()
+        {
+            // FAILS: element 10 is at index 1, but expects 5
+            int[] arr = { 5, 10, 15 };
+            Assert.That(_search.Search(arr, 10), Is.EqualTo(5));
+        }
+
+        [Test, Category("FailingTests")]
+        public void LinearSearch_Fail_ExpectsFoundWhenNotPresent()
+        {
+            // FAILS: 99 is not in array, but expects index 0
+            int[] arr = { 1, 2, 3, 4, 5 };
+            Assert.That(_search.Search(arr, 99), Is.EqualTo(0));
+        }
     }
 
     // ==============================
@@ -172,6 +192,26 @@ namespace SearchLibrary.Tests
             int[] arr = { 4, 4, 4, 4, 4 };
             Assert.That(_search.Search(arr, 7), Is.EqualTo(-1));
         }
+
+        // ==============================
+        // ❌ FAILING TEST CASES
+        // ==============================
+
+        [Test, Category("FailingTests")]
+        public void BinarySearch_Fail_WrongIndexForMiddleElement()
+        {
+            // FAILS: element 5 is at index 2, but expects 0
+            int[] arr = { 1, 3, 5, 7, 9 };
+            Assert.That(_search.Search(arr, 5), Is.EqualTo(0));
+        }
+
+        [Test, Category("FailingTests")]
+        public void BinarySearch_Fail_ExpectsFoundForMissingElement()
+        {
+            // FAILS: 6 is not in array, expects 3 instead of -1
+            int[] arr = { 1, 3, 5, 7, 9 };
+            Assert.That(_search.Search(arr, 6), Is.EqualTo(3));
+        }
     }
 
     // ==============================
@@ -276,6 +316,26 @@ namespace SearchLibrary.Tests
         {
             int[] arr = { 1, 3, 5, 7, 9, 11, 13, 15, 17 };
             Assert.That(_search.Search(arr, 100), Is.EqualTo(-1));
+        }
+
+        // ==============================
+        // ❌ FAILING TEST CASES
+        // ==============================
+
+        [Test, Category("FailingTests")]
+        public void JumpSearch_Fail_WrongIndexForFirstBlock()
+        {
+            // FAILS: element 3 is at index 1, but expects 99
+            int[] arr = { 1, 3, 5, 7, 9 };
+            Assert.That(_search.Search(arr, 3), Is.EqualTo(99));
+        }
+
+        [Test, Category("FailingTests")]
+        public void JumpSearch_Fail_ExpectsNotFoundWhenPresent()
+        {
+            // FAILS: element 9 exists at index 4, but expects -1
+            int[] arr = { 1, 3, 5, 7, 9 };
+            Assert.That(_search.Search(arr, 9), Is.EqualTo(-1));
         }
     }
 }
